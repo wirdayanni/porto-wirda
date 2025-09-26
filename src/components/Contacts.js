@@ -1,14 +1,9 @@
 function Contact() {
   return (
-    <section id="contact" className="py-20 px-6 bg-white">
+    <section id="contact" className="p-12 bg-gray-50 text-center">
       <h2 className="text-2xl font-bold mb-4">Contact Me</h2>
-      <p className="mb-4 text-gray-700">Feel free to reach out via email 👇</p>
-      <a
-        href="mailto:wirda@example.com"
-        className="text-blue-600 underline text-lg"
-      >
-        wirda@example.com
-      </a>
+      <p>Email: <a href="mailto:wirda@example.com" className="text-blue-600">wirda@example.com</a></p>
+      <p className="mt-2">Find me on <a href="https://linkedin.com" className="text-blue-600">LinkedIn</a></p>
     </section>
   );
 }
